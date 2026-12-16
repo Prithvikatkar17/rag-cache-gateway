@@ -16,6 +16,9 @@ class Settings(BaseSettings):
     # Retrieval-Augmented Generation (RAG) Settings
     RRF_K: int = 60                         # constant used for Hybrid Search scoring
     TOP_K_RETRIEVAL: int = 3                # how many documents to fetch per query
+    CHUNK_SIZE: int = 30        # words per chunk
+    CHUNK_OVERLAP: int = 8      # words shared between neighbouring chunks
+    DOCS_DIR: str = "data/source_docs"
     
     # Redis Index and Prefix Names for Documents
     DOC_INDEX: str = "idx:docs"

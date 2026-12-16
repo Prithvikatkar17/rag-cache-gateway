@@ -1,0 +1,1 @@
+AcmeCloud offers three plans: Starter, Pro and Enterprise. Starter costs 5 dollars a month and includes 5 GB of storage and email support. Pro costs 20 dollars a month and includes 100 GB of storage and chat support. Enterprise pricing is custom and includes a dedicated account manager and a 99.9 percent uptime guarantee.

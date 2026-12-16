@@ -1,0 +1,1 @@
+If you see error 504 gateway timeout, wait one minute and retry, because the server may be restarting. Error 429 means you have sent too many requests and must slow down. If uploads fail, check that the file is smaller than 2 GB. For any other problem contact support through the chat widget.

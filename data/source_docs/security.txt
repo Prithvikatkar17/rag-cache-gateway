@@ -1,0 +1,1 @@
+All data stored on AcmeCloud is encrypted at rest with AES-256 and in transit with TLS 1.3. Servers are hosted in Mumbai and Frankfurt. Two-factor authentication is available on every plan. Security audits are performed every year by an independent firm and the reports are available to Enterprise customers.
